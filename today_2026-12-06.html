@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Feedback</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 10pt;
+            color: #828282;
+            background-color: #f6f6ef;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f6f6ef;
+        }
+        .header {
+            background-color: #ff6600;
+            padding: 2px;
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            margin: 0;
+            padding: 6px;
+            font-size: 12pt;
+            font-weight: bold;
+            color: black;
+        }
+        .filters {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #828282;
+        }
+        .item {
+            padding: 3px 0;
+            margin-bottom: 5px;
+        }
+        .title {
+            line-height: 12pt;
+        }
+        .title a {
+            color: #000;
+            text-decoration: none;
+        }
+        .title a:visited {
+            color: #828282;
+        }
+        .title a:hover {
+            text-decoration: underline;
+        }
+        .meta {
+            font-size: 8pt;
+            color: #828282;
+            padding-left: 20px;
+        }
+        .meta a {
+            color: #828282;
+            text-decoration: none;
+        }
+        .meta a:hover {
+            text-decoration: underline;
+        }
+        .text {
+            font-size: 9pt;
+            color: #000;
+            padding: 5px 20px;
+            margin-top: 5px;
+            line-height: 14pt;
+            max-width: 800px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            margin-right: 4px;
+            font-size: 8pt;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .badge-claude { background-color: #d4a574; color: white; }
+        .badge-chatgpt { background-color: #10a37f; color: white; }
+        .badge-gemini { background-color: #4285f4; color: white; }
+        .badge-copilot { background-color: #6e40c9; color: white; }
+        .badge-perplexity { background-color: #4a9eff; color: white; }
+        .badge-grok { background-color: #000; color: white; }
+        .badge-unknown { background-color: #999; color: white; }
+        .badge-reddit { background-color: #ff4500; color: white; }
+        .badge-hackernews { background-color: #ff6600; color: white; }
+        .category {
+            font-size: 8pt;
+            color: #666;
+            font-style: italic;
+        }
+        .stats {
+            background-color: white;
+            padding: 10px;
+            margin: 20px 0;
+            border: 1px solid #828282;
+        }
+        .stats h3 {
+            margin-top: 0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Product Feedback Tracker</h1>
+        </div>
+
+        <div class="stats">
+            <h3>Overview</h3>
+            <p>
+                <strong>10</strong> items collected |
+                Last updated: 2026-12-06 23:00
+            </p>
+        </div>
+
+        
+        <div class="item">
+            <div class="title">
+                1. <a href="https://news.ycombinator.com/item?id=50788730" target="_blank">Re: Build a 100% Local Family Medical Companion on Mac...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 22:48 |
+                <span class="category">naming_terminology</span>
+            </div>
+            <div class="text">There may be some useful content in here, but the amount of slop around it makes this pretty impenetrable.&lt;p&gt;Just look at one of the &amp;quot;what will you learn&amp;quot; summaries:&lt;p&gt;&amp;gt; Combine MedGemma 2 multimodal vision (&amp;lt;|think|&amp;gt; traces + EXIF&amp;#x2F;HEIC normalization) with 4 server-bound tools (never passing member_id to the LLM), a 0 ms negation-aware emergency guardrail, and a two-layer A...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                2. <a href="https://news.ycombinator.com/item?id=50787756" target="_blank">Re: Making open-source models reliable research assist...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 21:07 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">A\ is blocking Chinese so bad that the Chinese model has no way to compare normal research with Claude output. So, OpenAI was claimed the best model for math.</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                3. <a href="https://news.ycombinator.com/item?id=50787208" target="_blank">Re: Show HN: Run your fleet of agents from grokbot on ...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-grok">grok</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 20:09 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">I&amp;#x27;ve been using Claude for most of my build work and especially been playing with terminals like Herdr, Herdr Core, and Rex over the last few months. These terminal multiplexers have become a core part of how I do my work, so I decided to figure out how to do this.&lt;p&gt;I also love grokbot, and grokbot makes things really easier, and then you can give your requests. I also have a Tesla, so somet...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                4. <a href="https://news.ycombinator.com/item?id=50785567" target="_blank">Re: Show HN: Opsh – A terminal AI assistant for Linux ...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-gemini">gemini</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 17:20 |
+                <span class="category">navigation, response_quality</span>
+            </div>
+            <div class="text">Author here.&lt;p&gt;opsh is a terminal UI for operating Linux servers over SSH, with an LLM in the loop. We built opsh at work to manage our Proxmox VMs and containers, and decided to open-source it (MIT). I spent the last three weeks cleaning it up and writing docs so it&amp;#x27;s actually usable outside our internal setup.&lt;p&gt;What it does:&lt;p&gt;- Runs commands on one host or many, with per-host output and t...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                5. <a href="https://news.ycombinator.com/item?id=50785523" target="_blank">Re: An Antikythera Field Trip...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 17:13 |
+                <span class="category">tone, navigation</span>
+            </div>
+            <div class="text">&amp;gt;By the end though, my conclusion was that some things stated as ‘fact’ about this mechanism are based on rusty testing methods.&lt;p&gt;&amp;gt;We have no fully rebuilt physical replica today.&lt;p&gt;&amp;gt;With the help of Claude, I somehow managed to find the contact of someone and meet them in person to ask them about the Antikythera metal conservation&lt;p&gt;&amp;gt;My strategy here was to ask Fable 5 what the books...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                6. <a href="https://news.ycombinator.com/item?id=50785017" target="_blank">Re: Show HN: UnboundedFigures – A collaborative worksp...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 16:20 |
+                <span class="category">error_messages, tone, navigation, response_quality</span>
+            </div>
+            <div class="text">Hello, my name is Tyler.&lt;p&gt;I have loved mathematics for a very long time, and my passion has helped me create UnboundedFigures, a platform for collaborative mathematical research, experimentation and discovery.&lt;p&gt;The best thing about math is the idea that the tiniest or sometimes the most insignificant looking discoveries can be the foundation of a huge breakthrough. However, I have noticed that t...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                7. <a href="https://news.ycombinator.com/item?id=50784891" target="_blank">Re: Local models are good enough now...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 16:06 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">&amp;gt; I shirked my Claude subscription usage a few months ago when Qwen3.8-27B released. I felt confident to say this because Qwen3.8-27B is the first open weight model that, ancedotely, solves nearly every task I encounter in my problem space.&lt;p&gt;If you’re reading this and thinking it’s time to buy hardware for local LLMs, you should know that this person’s experience is not normal.&lt;p&gt;Qwen3.8 27B i...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                8. <a href="https://news.ycombinator.com/item?id=50784736" target="_blank">Re: Local models are good enough now...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 15:49 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">This depends on your use case. Many of the open weights models trail the frontier models on scientific and engineering benchmarks by a good margin. I work on RF&amp;#x2F;DSP systems. Think algo development (detection&amp;#x2F;estimation commonly), to matlab sim, to c++ and&amp;#x2F;or VHDL, to hardware integration. Anthropic and openAI models have really started to excel at these tasks in the past 6-9 months....</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                9. <a href="https://news.ycombinator.com/item?id=50783722" target="_blank">Show HN: I built my wife a way to deploy Claude Code sites her clients can edit</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                1 points | 2 comments |
+                2026-12-06 13:40 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">my wife is a designer and is building more and more pages with claude code rather framer, webflow, figma sites. The issue there: 1.) deployment, 2.) clients can&amp;#x27;t edit.
+this is why i built heyweb for her.
+As i thought its a fun little side project, i released it to the world. the first site is on the house (no credit card needed), so really happy to hear back from you and see if it helps othe...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                10. <a href="https://news.ycombinator.com/item?id=50783471" target="_blank">Re: GroovyBeets – a free music studio in the browser, ...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-06 13:02 |
+                <span class="category">tone, navigation</span>
+            </div>
+            <div class="text">I am a composer and high school music teacher. When I teach music composition, my challenge is that my students have access to different technology and software, and consequently, I wanted to create a free online platform for anyone with a computer or tablet that suited my curriculum. GarageBand is a solid package, but many students do not have Macs. I created GroovyBeets from the ground up with t...</div>
+        </div>
+        
+
+        <div style="padding: 20px; text-align: center; color: #828282; font-size: 8pt;">
+            Generated from AI Product Feedback Collection System
+        </div>
+    </div>
+</body>
+</html>

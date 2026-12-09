@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Feedback</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 10pt;
+            color: #828282;
+            background-color: #f6f6ef;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f6f6ef;
+        }
+        .header {
+            background-color: #ff6600;
+            padding: 2px;
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            margin: 0;
+            padding: 6px;
+            font-size: 12pt;
+            font-weight: bold;
+            color: black;
+        }
+        .filters {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #828282;
+        }
+        .item {
+            padding: 3px 0;
+            margin-bottom: 5px;
+        }
+        .title {
+            line-height: 12pt;
+        }
+        .title a {
+            color: #000;
+            text-decoration: none;
+        }
+        .title a:visited {
+            color: #828282;
+        }
+        .title a:hover {
+            text-decoration: underline;
+        }
+        .meta {
+            font-size: 8pt;
+            color: #828282;
+            padding-left: 20px;
+        }
+        .meta a {
+            color: #828282;
+            text-decoration: none;
+        }
+        .meta a:hover {
+            text-decoration: underline;
+        }
+        .text {
+            font-size: 9pt;
+            color: #000;
+            padding: 5px 20px;
+            margin-top: 5px;
+            line-height: 14pt;
+            max-width: 800px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            margin-right: 4px;
+            font-size: 8pt;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .badge-claude { background-color: #d4a574; color: white; }
+        .badge-chatgpt { background-color: #10a37f; color: white; }
+        .badge-gemini { background-color: #4285f4; color: white; }
+        .badge-copilot { background-color: #6e40c9; color: white; }
+        .badge-perplexity { background-color: #4a9eff; color: white; }
+        .badge-grok { background-color: #000; color: white; }
+        .badge-unknown { background-color: #999; color: white; }
+        .badge-reddit { background-color: #ff4500; color: white; }
+        .badge-hackernews { background-color: #ff6600; color: white; }
+        .category {
+            font-size: 8pt;
+            color: #666;
+            font-style: italic;
+        }
+        .stats {
+            background-color: white;
+            padding: 10px;
+            margin: 20px 0;
+            border: 1px solid #828282;
+        }
+        .stats h3 {
+            margin-top: 0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Product Feedback Tracker</h1>
+        </div>
+
+        <div class="stats">
+            <h3>Overview</h3>
+            <p>
+                <strong>6</strong> items collected |
+                Last updated: 2026-12-09 02:12
+            </p>
+        </div>
+
+        
+        <div class="item">
+            <div class="title">
+                1. <a href="https://news.ycombinator.com/item?id=50816362" target="_blank">Show HN: Mcm Console Email Client</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                2 points | 1 comments |
+                2026-12-08 23:40 |
+                <span class="category">navigation</span>
+            </div>
+            <div class="text">Hi a console email client, runs on Linux, xxxBSD, Windows and Darwin*. 
+Works over internet&amp;#x2F;network with Imaps or reads local files from Maildir, mbox and MH files. Does not keep a local copy, works best with a good internet connection. 
+Written in C, with ncurses. And a bit *kuch* of help from Claude. 
+The mail part is feature complete. Designed to be controlled as much as possible the keybo...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                2. <a href="https://news.ycombinator.com/item?id=50814983" target="_blank">Ask HN: Have you given up on privacy to use AI?</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                5 points | 5 comments |
+                2026-12-08 21:38 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">Hi everyone.&lt;p&gt;First of all, I am not a full-time or professional developer. I use AI quite a lot for research, features like ChatGPT dots for daily website checking for job offers&amp;#x2F;deals, general chat, and the like. I also use it to vibe code small utilities I sometimes want&amp;#x2F;need for personal projects.&lt;p&gt;I am from a European country and don&amp;#x27;t earn a lot of money, so buying a 5k mach...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                3. <a href="https://news.ycombinator.com/item?id=50814021" target="_blank">Re: A read-only MCP gateway for Claude with OS Keychai...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-08 20:23 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">This is an MCP to allow read only access for Claude Code&amp;#x2F;desktop. When you add credentials to the Ternlux app, it encrypts them with your system&amp;#x27;s secure storage and Claude never sees them. It has 3 settings:&lt;p&gt;Claude can see schema of the tables only
+Number 1 + Claude can run read only queries and see your data
+Number 1 &amp;amp; 2 + Claude can run javascript with your approval to join betw...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                4. <a href="https://news.ycombinator.com/item?id=50813790" target="_blank">Re: A.I. may threaten vital tool for digital security,...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-08 20:06 |
+                <span class="category">tone</span>
+            </div>
+            <div class="text">It sounds to me like they both found an ECC vulnerability that the NSA has been exploiting for years.  Anthropic dropped me down to Opus 4.8 when i asked it about the article, and we actually _have_ the cybersecurity approval for it.</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                5. <a href="https://news.ycombinator.com/item?id=50813415" target="_blank">Show HN: Hotline – Text or call local Claude Code and Codex from your phone</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-grok">grok</span> <span class="badge badge-hackernews">hackernews</span> |
+                6 points | 5 comments |
+                2026-12-08 19:39 |
+                <span class="category">navigation</span>
+            </div>
+            <div class="text">Hi HN, I’m George, I like to build (relatively) beautiful things.&lt;p&gt;This is yet another agent team, like Grok bot, but it’s my take on it. It’s self hosted, supports a lot of complex features like: an agent gets it’s own browser, it’s own computer (separate repo, also open source), supports sharing secrets with the agent, supports voice calls, supports bringing your own agent (via acp), or using y...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                6. <a href="https://news.ycombinator.com/item?id=50812321" target="_blank">Re: Copilot Fusion...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-gemini">gemini</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-08 18:29 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">The feedback I&amp;#x27;ve seen from friends that have tried fusion is that it&amp;#x27;s too opaque and too inconsistent in terms of which model it uses and causes a lot more errors. So far the only orchestrator I&amp;#x27;ve had luck with is the simpler Gemini Neon -&amp;gt; Hydrogen mode in agy.</div>
+        </div>
+        
+
+        <div style="padding: 20px; text-align: center; color: #828282; font-size: 8pt;">
+            Generated from AI Product Feedback Collection System
+        </div>
+    </div>
+</body>
+</html>

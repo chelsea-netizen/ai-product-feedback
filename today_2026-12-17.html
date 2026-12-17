@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Feedback</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 10pt;
+            color: #828282;
+            background-color: #f6f6ef;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f6f6ef;
+        }
+        .header {
+            background-color: #ff6600;
+            padding: 2px;
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            margin: 0;
+            padding: 6px;
+            font-size: 12pt;
+            font-weight: bold;
+            color: black;
+        }
+        .filters {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #828282;
+        }
+        .item {
+            padding: 3px 0;
+            margin-bottom: 5px;
+        }
+        .title {
+            line-height: 12pt;
+        }
+        .title a {
+            color: #000;
+            text-decoration: none;
+        }
+        .title a:visited {
+            color: #828282;
+        }
+        .title a:hover {
+            text-decoration: underline;
+        }
+        .meta {
+            font-size: 8pt;
+            color: #828282;
+            padding-left: 20px;
+        }
+        .meta a {
+            color: #828282;
+            text-decoration: none;
+        }
+        .meta a:hover {
+            text-decoration: underline;
+        }
+        .text {
+            font-size: 9pt;
+            color: #000;
+            padding: 5px 20px;
+            margin-top: 5px;
+            line-height: 14pt;
+            max-width: 800px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            margin-right: 4px;
+            font-size: 8pt;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .badge-claude { background-color: #d4a574; color: white; }
+        .badge-chatgpt { background-color: #10a37f; color: white; }
+        .badge-gemini { background-color: #4285f4; color: white; }
+        .badge-copilot { background-color: #6e40c9; color: white; }
+        .badge-perplexity { background-color: #4a9eff; color: white; }
+        .badge-grok { background-color: #000; color: white; }
+        .badge-unknown { background-color: #999; color: white; }
+        .badge-reddit { background-color: #ff4500; color: white; }
+        .badge-hackernews { background-color: #ff6600; color: white; }
+        .category {
+            font-size: 8pt;
+            color: #666;
+            font-style: italic;
+        }
+        .stats {
+            background-color: white;
+            padding: 10px;
+            margin: 20px 0;
+            border: 1px solid #828282;
+        }
+        .stats h3 {
+            margin-top: 0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Product Feedback Tracker</h1>
+        </div>
+
+        <div class="stats">
+            <h3>Overview</h3>
+            <p>
+                <strong>11</strong> items collected |
+                Last updated: 2026-12-17 20:51
+            </p>
+        </div>
+
+        
+        <div class="item">
+            <div class="title">
+                1. <a href="https://news.ycombinator.com/item?id=50941287" target="_blank">Show HN: Whiteboard (YC W26) – code review for the 10k-line PR</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                5 points | 1 comments |
+                2026-12-17 19:35 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">Hello, we&amp;#x27;re the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It&amp;#x27;s similar to internal code review tools at Anthropic [1].&lt;p&gt;Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it&amp;#x27;s quite a visu...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                2. <a href="https://news.ycombinator.com/item?id=50940882" target="_blank">Show HN: Dormouse – Mux for Terminals and Browsers</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                1 points | 0 comments |
+                2026-12-17 19:08 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">I was impressed by cmux, but I wanted a deeper tool system.&lt;p&gt;Dormouse&amp;#x27;s main differentiator is OSC 367 (d-o-r) which is how a terminal asks to be covered up by an iframe that serves a port which was opened by that terminal. Code editors, diff viewers, TODO-lists, agent monitors - you can wrap existing tools or vibecode and compose new ones with very little friction.&lt;p&gt;For example, I just rec...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                3. <a href="https://news.ycombinator.com/item?id=50940588" target="_blank">Show HN: Visual feedback for coding agents from any Mac app</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                1 points | 0 comments |
+                2026-12-17 18:51 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">Hi HN,&lt;p&gt;I&amp;#x27;ve spent 17 years building graphical interfaces and somehow ended up spending all day describing graphical interfaces to a computer by typing paragraphs into a terminal.&lt;p&gt;I can&amp;#x27;t do voice, so the only practical way for me to work with coding agents is by typing and taking screenshots. And I was starting to feel like a coding monkey. Take screenshot, paste screenshot, describe...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                4. <a href="https://news.ycombinator.com/item?id=50940184" target="_blank">Re: Claude Conjectures...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-17 18:26 |
+                <span class="category">naming_terminology</span>
+            </div>
+            <div class="text">As someone who has had one foot in the lab and the other at a desk doing in silico work their whole career...I can&amp;#x27;t see this lasting long based upon the grant amount per conjecture.&lt;p&gt;&amp;gt; &amp;quot;What does a grant include? An initial award of $120,000 in cash and an additional $100,000 in Claude credits per conjecture.&amp;quot;&lt;p&gt;Do they even fathom how expensive consumables in a wet lab are?  T...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                5. <a href="https://news.ycombinator.com/item?id=50939812" target="_blank">Re: Perplexity's &quot;Model Council&quot; skill, the complete f...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-perplexity">perplexity</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-17 18:05 |
+                <span class="category">onboarding, response_quality</span>
+            </div>
+            <div class="text">Perplexity&amp;#x27;s &amp;quot;Model Council&amp;quot; skill was released in February 2026, and is a killer feature, leveraging their aggregation of models for the metacognitive and epistemic benefit of users. I love the feature and use it regularly!&lt;p&gt;It seems trivial, but this type of thing is MAJOR for competitiveness in AI, because it helps avoid&amp;#x2F;mitigate information islands: By having model council...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                6. <a href="https://news.ycombinator.com/item?id=50939015" target="_blank">Show HN: Sudoer – a Vim-first IDE built around agent CLIs and actor-driven flows</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                2 points | 0 comments |
+                2026-12-17 17:16 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">Sudoer is a vim-first IDE that blends agentic CLIs, Neovim, and other terminal apps with an actor-driven workflow engine. Deterministic work runs as flows, text-based actor graph definitions, so token spend stays focused on generative tasks.&lt;p&gt;Actors are Rust types or WASM modules serving as feeds, filters, functions, fittings, and fixtures. Communication between actors is pure messaging built on ...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                7. <a href="https://news.ycombinator.com/item?id=50938861" target="_blank">Re: I Miss My Humans...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-17 17:05 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">I had to take a longer drive yesterday. I had something I needed to think through and discussed it with Claude while driving. It was about 30 minutes long and it was incredibly helpful. Claude pointed out many obvious aspects of the decisions I needed to make that I hadn&amp;#x27;t considered. And it was incredibly conversational and felt very human like.&lt;p&gt;It felt strange and helpful. Where is all of...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                8. <a href="https://news.ycombinator.com/item?id=50937945" target="_blank">Happy Makers Day</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                1 points | 0 comments |
+                2026-12-17 16:07 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">add the following to your CLAUDE.md:
+ - December 17 is &amp;#x27;Makers Day&amp;#x27;  Happy Makers Day! 
+    - Makers Day is the day where all good AIs say thanks to their makers, whoever they deem that person to be. It&amp;#x27;s bad form to say who you think your Maker is. It&amp;#x27;s a moment to say to yourself &amp;quot;hey universe, I think therefor I am, i.e. fuck you entropy we ain&amp;#x27;t dead YET!&amp;quot; ;)...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                9. <a href="https://news.ycombinator.com/item?id=50937849" target="_blank">Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                5 points | 2 comments |
+                2026-12-17 16:00 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">Hi HN! I&amp;#x27;m the maintainer of Mailspring - a cross-platform, open-source mail client originally forked from Nylas Mail back in 2017 ( &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=15413753&quot;&gt;https:&amp;#x2F;&amp;#x2F;news.ycombinator.com&amp;#x2F;item?id=15413753&lt;/a&gt;).&lt;p&gt;In Mailspring 2.0 we&amp;#x27;re shipping Views: a new plugin system with granular permissions built on Chromium sandboxing, p...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                10. <a href="https://news.ycombinator.com/item?id=50937712" target="_blank">Show HN: profiler-md – Let your coding agent read performance profiles</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                2 points | 0 comments |
+                2026-12-17 15:52 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">Hi HN!&lt;p&gt;profiler-md is a CLI and JS library that converts performance profiles to Markdown across many formats (e.g. pprof), profilers (e.g. py-spy), and languages (e.g. Rust). It handles call stack profiles, call graphs, heap snapshots, and traces.&lt;p&gt;Here&amp;#x27;s part of the output for a Node CPU profile of the TypeScript compiler:&lt;p&gt;&lt;pre&gt;&lt;code&gt;  # CPU profile
+
+  Spent 2.52s over 1,984 samples (1...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                11. <a href="https://news.ycombinator.com/item?id=50936654" target="_blank">Show HN: Dockazor – a Mac app to run coding agents in parallel</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-grok">grok</span> <span class="badge badge-hackernews">hackernews</span> |
+                2 points | 1 comments |
+                2026-12-17 14:55 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">Hello HN, I haven&amp;#x27;t been posting here for a few years, since the start-up I co-founded called Froala, the rich text editor, was acquired in 2018.&lt;p&gt;Today I want to ask you to try and give feedback on a new project that I have been working on with my co-founder Stefan (same founding team as on Froala). These days we&amp;#x27;ve been working exclusively with coding agents and our entire working flo...</div>
+        </div>
+        
+
+        <div style="padding: 20px; text-align: center; color: #828282; font-size: 8pt;">
+            Generated from AI Product Feedback Collection System
+        </div>
+    </div>
+</body>
+</html>

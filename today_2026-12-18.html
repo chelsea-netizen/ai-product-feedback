@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Feedback</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 10pt;
+            color: #828282;
+            background-color: #f6f6ef;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f6f6ef;
+        }
+        .header {
+            background-color: #ff6600;
+            padding: 2px;
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            margin: 0;
+            padding: 6px;
+            font-size: 12pt;
+            font-weight: bold;
+            color: black;
+        }
+        .filters {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #828282;
+        }
+        .item {
+            padding: 3px 0;
+            margin-bottom: 5px;
+        }
+        .title {
+            line-height: 12pt;
+        }
+        .title a {
+            color: #000;
+            text-decoration: none;
+        }
+        .title a:visited {
+            color: #828282;
+        }
+        .title a:hover {
+            text-decoration: underline;
+        }
+        .meta {
+            font-size: 8pt;
+            color: #828282;
+            padding-left: 20px;
+        }
+        .meta a {
+            color: #828282;
+            text-decoration: none;
+        }
+        .meta a:hover {
+            text-decoration: underline;
+        }
+        .text {
+            font-size: 9pt;
+            color: #000;
+            padding: 5px 20px;
+            margin-top: 5px;
+            line-height: 14pt;
+            max-width: 800px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            margin-right: 4px;
+            font-size: 8pt;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .badge-claude { background-color: #d4a574; color: white; }
+        .badge-chatgpt { background-color: #10a37f; color: white; }
+        .badge-gemini { background-color: #4285f4; color: white; }
+        .badge-copilot { background-color: #6e40c9; color: white; }
+        .badge-perplexity { background-color: #4a9eff; color: white; }
+        .badge-grok { background-color: #000; color: white; }
+        .badge-unknown { background-color: #999; color: white; }
+        .badge-reddit { background-color: #ff4500; color: white; }
+        .badge-hackernews { background-color: #ff6600; color: white; }
+        .category {
+            font-size: 8pt;
+            color: #666;
+            font-style: italic;
+        }
+        .stats {
+            background-color: white;
+            padding: 10px;
+            margin: 20px 0;
+            border: 1px solid #828282;
+        }
+        .stats h3 {
+            margin-top: 0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Product Feedback Tracker</h1>
+        </div>
+
+        <div class="stats">
+            <h3>Overview</h3>
+            <p>
+                <strong>7</strong> items collected |
+                Last updated: 2026-12-18 20:53
+            </p>
+        </div>
+
+        
+        <div class="item">
+            <div class="title">
+                1. <a href="https://news.ycombinator.com/item?id=50957075" target="_blank">Re: I resigned from Google today. I ran the AI interpr...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-18 20:45 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">&amp;gt; The OpenAI Hugging Face incident was our clearest warning of what misalignment can mean.&lt;p&gt;It&amp;#x27;s interesting how hard people in the industry have tried to frame this as an &amp;quot;alignment&amp;quot; and &amp;quot;safety&amp;quot; issue rather than the &amp;quot;liability&amp;quot; one that it obviously is in reality. They want to blame the model and deflect all responsibility for enabling attacks in a test en...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                2. <a href="https://news.ycombinator.com/item?id=50956533" target="_blank">Re: Show HN: 107.9 tok/s on one RTX 3090 with Mistral ...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-perplexity">perplexity</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-18 19:57 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">One of the more interesting results I got was going from 62.95 to 69.64 tok&amp;#x2F;s with exactly the same 11,064 GPU cache misses and identical 256 output tokens. I just started the PCIe transfers for the routed experts earlier, while the GPU was still running the mixer. Same amount of data to move, less time spent waiting for it.&lt;p&gt;The GGUF is 49.72 GiB. I quantized the dense trunk to Q8_0 and lef...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                3. <a href="https://news.ycombinator.com/item?id=50956499" target="_blank">Show HN: I built a spec language and used it to find bugs in know libraries</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                1 points | 0 comments |
+                2026-12-18 19:55 |
+                <span class="category">navigation</span>
+            </div>
+            <div class="text">Hey HN,&lt;p&gt;I&amp;#x27;ve been building laros, a multi-entity memory (hitting 97% on MEME, about to release) with Claude. It was all good and beautiful until I dived into the code and found out what most seasoned devs discover at some point: Claude lies. Bluffs. Invents its own rules and conventions and follows them to unimaginable ends. We&amp;#x27;ve all seen the stories on the net.&lt;p&gt;The design and archi...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                4. <a href="https://news.ycombinator.com/item?id=50956240" target="_blank">Re: Anthropic's Rattle Language...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-18 19:31 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">I wouldn&amp;#x27;t be surprised if Anthropic simply ran an experiment asking Claude to build it&amp;#x27;s own programming language.&lt;p&gt;I&amp;#x27;m in no way saying that there&amp;#x27;s not thought around this one. I&amp;#x27;m simply saying if you ask ChatGPT&amp;#x2F;Claude to invent a programming language that focusses on verifiable output both more or less would end up inventing this.&lt;p&gt;A human would have taken a e...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                5. <a href="https://news.ycombinator.com/item?id=50955643" target="_blank">Re: One Month Running a Claude Adviser Across Three Ag...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-18 18:49 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">Author here. This is a follow-up to my earlier post on Tasklease, the orchestration system that I designed to coordinate agents or other workloads across machines. I am looking at the lessons of what worked and didn&amp;#x27;t work over 31 days across six machines and three agent runtimes (Claude Code, Codex, and Antigravity). For me this works very well but there are probably a lot of different ways ...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                6. <a href="https://news.ycombinator.com/item?id=50953475" target="_blank">Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                1 points | 0 comments |
+                2026-12-18 16:25 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">&amp;quot;open-source JARVIS&amp;quot;
+I wanted a JARVIS for my first home I bought as a 31-year-old army veteran. 
+I was starting my own personal training company, applying to part time jobs in the meanitime, wanted security, music, my garmin data, all in one place so that one assistant can handle the small stuff so I could focus on what really matters. It&amp;#x27;s in beta right now but my idea was to star...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                7. <a href="https://news.ycombinator.com/item?id=50952534" target="_blank">Re: Show HN: Tandem – An app Skydive clicks to put its...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-18 15:13 |
+                <span class="category">navigation, response_quality</span>
+            </div>
+            <div class="text">Hi HN, I&amp;#x27;m the creator of Tandem and founder of Sayinko, a small independent lab.&lt;p&gt;When Skydive came out on Monday, like many people I had a lot of fun with it. For me it was the crazy fast menu traversing that was the most surprising, like it knew in advance where all the buttons would be.&lt;p&gt;It also managed to burn through my remaining Codex usage for the week since it uses up your allowanc...</div>
+        </div>
+        
+
+        <div style="padding: 20px; text-align: center; color: #828282; font-size: 8pt;">
+            Generated from AI Product Feedback Collection System
+        </div>
+    </div>
+</body>
+</html>

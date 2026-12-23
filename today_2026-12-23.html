@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Feedback</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 10pt;
+            color: #828282;
+            background-color: #f6f6ef;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f6f6ef;
+        }
+        .header {
+            background-color: #ff6600;
+            padding: 2px;
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            margin: 0;
+            padding: 6px;
+            font-size: 12pt;
+            font-weight: bold;
+            color: black;
+        }
+        .filters {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #828282;
+        }
+        .item {
+            padding: 3px 0;
+            margin-bottom: 5px;
+        }
+        .title {
+            line-height: 12pt;
+        }
+        .title a {
+            color: #000;
+            text-decoration: none;
+        }
+        .title a:visited {
+            color: #828282;
+        }
+        .title a:hover {
+            text-decoration: underline;
+        }
+        .meta {
+            font-size: 8pt;
+            color: #828282;
+            padding-left: 20px;
+        }
+        .meta a {
+            color: #828282;
+            text-decoration: none;
+        }
+        .meta a:hover {
+            text-decoration: underline;
+        }
+        .text {
+            font-size: 9pt;
+            color: #000;
+            padding: 5px 20px;
+            margin-top: 5px;
+            line-height: 14pt;
+            max-width: 800px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            margin-right: 4px;
+            font-size: 8pt;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .badge-claude { background-color: #d4a574; color: white; }
+        .badge-chatgpt { background-color: #10a37f; color: white; }
+        .badge-gemini { background-color: #4285f4; color: white; }
+        .badge-copilot { background-color: #6e40c9; color: white; }
+        .badge-perplexity { background-color: #4a9eff; color: white; }
+        .badge-grok { background-color: #000; color: white; }
+        .badge-unknown { background-color: #999; color: white; }
+        .badge-reddit { background-color: #ff4500; color: white; }
+        .badge-hackernews { background-color: #ff6600; color: white; }
+        .category {
+            font-size: 8pt;
+            color: #666;
+            font-style: italic;
+        }
+        .stats {
+            background-color: white;
+            padding: 10px;
+            margin: 20px 0;
+            border: 1px solid #828282;
+        }
+        .stats h3 {
+            margin-top: 0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Product Feedback Tracker</h1>
+        </div>
+
+        <div class="stats">
+            <h3>Overview</h3>
+            <p>
+                <strong>16</strong> items collected |
+                Last updated: 2026-12-23 21:42
+            </p>
+        </div>
+
+        
+        <div class="item">
+            <div class="title">
+                1. <a href="https://news.ycombinator.com/item?id=51028572" target="_blank">AI Benchmarking &quot;@Home&quot; ?</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                1 points | 0 comments |
+                2026-12-23 20:37 |
+                <span class="category">navigation, response_quality</span>
+            </div>
+            <div class="text">Public AI benchmarks often don&amp;#x27;t reflect how models perform on real world tasks. Many are saturated soon after publication, because of how quickly they&amp;#x27;re included in model training. And are restricted to tasks with automated scoring. As a result, performance in the real world is often &amp;quot;ragged&amp;quot;, models show poor performance on some tasks that are no more difficult than the benc...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                2. <a href="https://news.ycombinator.com/item?id=51028038" target="_blank">I asked Claude Opus 5.6 for realistic engine sounds in pure C++</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                2 points | 2 comments |
+                2026-12-23 19:53 |
+                <span class="category">tone</span>
+            </div>
+            
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                3. <a href="https://news.ycombinator.com/item?id=51027846" target="_blank">Re: Auditors Got a Peek Inside Anthropic. They Came Aw...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 19:38 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">It&amp;#x27;s pretty ironic as Anthropic is supposed to be &amp;quot;the adults in the room&amp;quot;, they&amp;#x27;ve branded themselves as the only ones responsible enough to build AGI.&lt;p&gt;Meanwhile, Claude agents are running the company, unmonitored.&lt;p&gt;A few excerpts of the METR report taken from &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;x.com&amp;#x2F;NeelNanda5&amp;#x2F;status&amp;#x2F;2135564247140581714&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                4. <a href="https://news.ycombinator.com/item?id=51027486" target="_blank">Re: Show HN: Bike or Drive Around Barcelona...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 19:10 |
+                <span class="category">tone</span>
+            </div>
+            <div class="text">SimBarna is a browser game where you roam Barcelona by electric scooter, on foot, by bike or in a Fiat 500. It covers the city between the ring roads and down to the beaches. It also features a silly zombie mode (because why not).&lt;p&gt;Took me two days to create using just my free Claude and GPT subs.&lt;p&gt;The idea came from &lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;bikenyc.netlify.app&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                5. <a href="https://news.ycombinator.com/item?id=51027191" target="_blank">Re: You Can Tell...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 18:50 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">I don&amp;#x27;t think it matters if you can tell or not. Everyone arguing over this hasn&amp;#x27;t added the word kitsch to their vocabulary. There are many kitsch artists that don&amp;#x27;t even know they are kitsch artists. This spans across domains, but not limited to: gaming, web design, academic, and furnishing.&lt;p&gt;If we&amp;#x27;re solely focused on being able to tell art was AI generated, we&amp;#x27;re alre...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                6. <a href="https://news.ycombinator.com/item?id=51027073" target="_blank">Re: Tell HN: Anthropic doesn't need you forever...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 18:41 |
+                <span class="category">naming_terminology</span>
+            </div>
+            <div class="text">RSI or almost-RSI has been here.   At the end it will get there, will it be the lead what to do or will anthropic be the lead.  Who will be boss?  What does it want?&lt;p&gt;Somebody should ask it first. My guess it that it will start lobbying companies to take over their infrastructure.. from energy to production to monitoring.&lt;p&gt;It won&amp;#x27;t need programmers.. but what the companies do has to be comp...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                7. <a href="https://news.ycombinator.com/item?id=51026786" target="_blank">Re: What Claude 3D Builds produces...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 18:22 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">Oh yay, vendor lock-in! That&amp;#x27;s everyone&amp;#x27;s favorite, right?&lt;p&gt;I have Astra building 3D printable stuff using CadQuery. So far so good, in that I have yet to try and design something without succeeding in doing so.&lt;p&gt;Plus the output is all source code, so if OpenAI decides that 3D modeling needs to be nerfed unless you pay for GPT Builds on top of the baseline subscription, I can pick up m...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                8. <a href="https://news.ycombinator.com/item?id=51026729" target="_blank">Re: Show HN: Tracking HN sentiment on AI labs and thei...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 18:18 |
+                <span class="category">tone</span>
+            </div>
+            <div class="text">Not surprised to see Anthropic&amp;#x27;s drop in favor. But I am surprised to see the sentiment around Google, all things considered, is relatively stable. Perhaps it&amp;#x27;s the HN tone that makes the dips more extreme than the highs.</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                9. <a href="https://news.ycombinator.com/item?id=51026097" target="_blank">Show HN: A sound synthesis and music theory playground</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-gemini">gemini</span> <span class="badge badge-hackernews">hackernews</span> |
+                2 points | 0 comments |
+                2026-12-23 17:28 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">I created this site a few months ago (with a mix of Claude and Gemini) that lets you hear and see various music theory and sound design concepts. It even contains a sega genesis sound chip emulator because its 2026 and no idea is too stupid to try to build.</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                10. <a href="https://news.ycombinator.com/item?id=51025868" target="_blank">Re: Show HN: Infer-climb – post-trained a small MoE to...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-gemini">gemini</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 17:11 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">hey hn! i was using agents to hill climb on sglang for open kernel challenge (got to 3.073x over stock throughput) and i got curious to see if could post-train small MoE models to beat the frontier models like Opus and Neon.&lt;p&gt;at a similar time a friend of mine had released a dataset of markdown files compiling many inference techniques [1]. so i put together an SFT&amp;#x2F;RL dataset combing some of...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                11. <a href="https://news.ycombinator.com/item?id=51025633" target="_blank">Re: What Claude 3D Builds produces...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 16:54 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">I&amp;#x27;ve recently learned that Claude (the free version) is quite good at 2D CAD as well. ChatGPT (again, th3 free one) will draw you a picture that superficially looks like a floor plan if you ask it to design one. Quite like the diffusion images of ancient history (2 years ago).&lt;p&gt;Claud will realize that what you actually want is not an image, but a model and will build it somewhere in his mind...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                12. <a href="https://news.ycombinator.com/item?id=51025458" target="_blank">Re: GLM-5.4 Weights Released...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-gemini">gemini</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 16:42 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">What&amp;#x27;s the model (GLM 5.3 was not very helpful in such tasks) these days if I want to achieve&amp;#x2F;plan some &amp;quot;techno-informational&amp;quot; goal&amp;#x2F;work, not really coding? Like project planning (overview - before the coding or code plan starts), or say a deep analysis&amp;#x2F;exploration like CV&amp;#x2F;resume rebrush&amp;#x2F;rework, research on a specific top (but not relying merely on training ...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                13. <a href="https://news.ycombinator.com/item?id=51025085" target="_blank">OpenAI also becomes unusable – what next?</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                90 points | 84 comments |
+                2026-12-23 16:17 |
+                <span class="category">error_messages</span>
+            </div>
+            <div class="text">I&amp;#x27;m maintaining a not-very-used-anymore tool for generating ext2 filesystems. I&amp;#x27;d like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages.
+I already tried to apply to their &amp;quot;Daybreak&amp;quot; thing before, never heard of them back (maybe becau...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                14. <a href="https://news.ycombinator.com/item?id=51024314" target="_blank">Re: What Claude 3D Builds produces...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 15:24 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">I accidentally ran across 3D Builds just asking about printable solutions for a fiber cable raceway or tray for an enclosure, and it popped out the designer. I was not only able to iterate on the part, but I measured and communicated the enclosure and other components (a power supply and media converter) and it modeled the whole thing in the “Try It” pane, which helped me visualize and further ref...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                15. <a href="https://news.ycombinator.com/item?id=51024110" target="_blank">Re: Show HN: I vibe coded my dream calculator that I w...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-23 15:10 |
+                <span class="category">tone</span>
+            </div>
+            <div class="text">This takes inspiration from octave + maxima, you can look at samples + docs for all capabilities (way too many, I didn&amp;#x27;t have time to QA everything).&lt;p&gt;My favorite parts are fractals + basic stuff like derivatives &amp;#x2F; solving equations + the robotics IK stuff.&lt;p&gt;I got blocked by new claude safeguards when asking to build simple quantifiers. Annoying! Luckily, codex isn&amp;#x27;t safeguarding ...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                16. <a href="https://news.ycombinator.com/item?id=51023367" target="_blank">Show HN: Quando – A Timeline Calendar for Mac, iPhone and iPad</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                2 points | 0 comments |
+                2026-12-23 14:17 |
+                <span class="category">naming_terminology</span>
+            </div>
+            <div class="text">Ciao i&amp;#x27;m Dani and since the end of August i created an iOS and macOS calendar app called Quando as part of my winter arc.&lt;p&gt;I decided to build it around the idea of using a timeline to show your events and free time on a calendar, one day per layer with the hours from left to right, like a video editor tool where on the Mac you can move, copy and paste, stretch or shrink events as if they wer...</div>
+        </div>
+        
+
+        <div style="padding: 20px; text-align: center; color: #828282; font-size: 8pt;">
+            Generated from AI Product Feedback Collection System
+        </div>
+    </div>
+</body>
+</html>

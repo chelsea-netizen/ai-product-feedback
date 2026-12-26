@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Feedback</title>
+    <style>
+        body {
+            font-family: Verdana, Geneva, sans-serif;
+            font-size: 10pt;
+            color: #828282;
+            background-color: #f6f6ef;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 85%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #f6f6ef;
+        }
+        .header {
+            background-color: #ff6600;
+            padding: 2px;
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            margin: 0;
+            padding: 6px;
+            font-size: 12pt;
+            font-weight: bold;
+            color: black;
+        }
+        .filters {
+            background-color: white;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #828282;
+        }
+        .item {
+            padding: 3px 0;
+            margin-bottom: 5px;
+        }
+        .title {
+            line-height: 12pt;
+        }
+        .title a {
+            color: #000;
+            text-decoration: none;
+        }
+        .title a:visited {
+            color: #828282;
+        }
+        .title a:hover {
+            text-decoration: underline;
+        }
+        .meta {
+            font-size: 8pt;
+            color: #828282;
+            padding-left: 20px;
+        }
+        .meta a {
+            color: #828282;
+            text-decoration: none;
+        }
+        .meta a:hover {
+            text-decoration: underline;
+        }
+        .text {
+            font-size: 9pt;
+            color: #000;
+            padding: 5px 20px;
+            margin-top: 5px;
+            line-height: 14pt;
+            max-width: 800px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 2px 6px;
+            margin-right: 4px;
+            font-size: 8pt;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .badge-claude { background-color: #d4a574; color: white; }
+        .badge-chatgpt { background-color: #10a37f; color: white; }
+        .badge-gemini { background-color: #4285f4; color: white; }
+        .badge-copilot { background-color: #6e40c9; color: white; }
+        .badge-perplexity { background-color: #4a9eff; color: white; }
+        .badge-grok { background-color: #000; color: white; }
+        .badge-unknown { background-color: #999; color: white; }
+        .badge-reddit { background-color: #ff4500; color: white; }
+        .badge-hackernews { background-color: #ff6600; color: white; }
+        .category {
+            font-size: 8pt;
+            color: #666;
+            font-style: italic;
+        }
+        .stats {
+            background-color: white;
+            padding: 10px;
+            margin: 20px 0;
+            border: 1px solid #828282;
+        }
+        .stats h3 {
+            margin-top: 0;
+            color: #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>AI Product Feedback Tracker</h1>
+        </div>
+
+        <div class="stats">
+            <h3>Overview</h3>
+            <p>
+                <strong>7</strong> items collected |
+                Last updated: 2026-12-26 20:33
+            </p>
+        </div>
+
+        
+        <div class="item">
+            <div class="title">
+                1. <a href="https://news.ycombinator.com/item?id=51065956" target="_blank">Re: Ask HN: When was last time AI answered you honestl...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-26 20:05 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">When I was setting up my DeepSeek cluster Claude suggested a system prompt of &amp;quot;be concise; if you don&amp;#x27;t know say so&amp;quot;. Consequently I often get hedged responses and the occasional &amp;quot;I don&amp;#x27;t know&amp;quot;.</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                2. <a href="https://news.ycombinator.com/item?id=51065887" target="_blank">Re: Ask HN: How are you hoping to build a business in ...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-gemini">gemini</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-26 20:00 |
+                <span class="category">navigation</span>
+            </div>
+            <div class="text">Some things are still hard and expensive. Anything involving geospatial data would probably give you an opportunity to take a margin.&lt;p&gt;I’m trying to build a free app for planning vacations, but the data needs to be good, which means it needs to be Google, which means it needs to be expensive.&lt;p&gt;I’ve tried just using Gemini directly and I’m convinced there is an important role for a dedicated UX. ...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                3. <a href="https://news.ycombinator.com/item?id=51065360" target="_blank">Re: Statistical Analysis of Trump's Truths...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-26 19:18 |
+                <span class="category">tone, response_quality</span>
+            </div>
+            <div class="text">First, there is ZERO mention of Epstein, that I could see.&lt;p&gt;Second, HE&amp;#x27;S A CHATBOT, HIMSELF.&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;www.techdirt.com&amp;#x2F;2025&amp;#x2F;04&amp;#x2F;29&amp;#x2F;the-hallucinating-chatgpt-presidency&amp;#x2F;&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#x2F;www.techdirt.com&amp;#x2F;2025&amp;#x2F;04&amp;#x2F;29&amp;#x2F;the-hallucinating-chatgp...&lt;/a&gt;&lt;p&gt;&amp;gt; Tue, Apr 29th 2025 09:34am - Mike Masnick&lt;p&gt;&amp;gt; We generall...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                4. <a href="https://news.ycombinator.com/item?id=51064254" target="_blank">Re: Ask HN: When was last time AI answered you honestl...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-26 17:55 |
+                <span class="category">response_quality</span>
+            </div>
+            <div class="text">How broad an answer space will you accept? Yesterday, I asked NemoChonk-Nano running inside oMLX&amp;#x27;s web chat interface how to get it to use a TOS key and cert; it said it couldn&amp;#x27;t be sure what I meant by oMLX and asked me to paste readme text or a URL. (I thought oMLX would, like llama-swap and oh-my-pi, expose an integrated search engine for its docs&amp;#x2F;code.)&lt;p&gt;There are a lot of time...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                5. <a href="https://news.ycombinator.com/item?id=51063389" target="_blank">Re: Frontier AI arrives in laptop-sized open models ap...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-26 16:52 |
+                <span class="category">naming_terminology</span>
+            </div>
+            <div class="text">I can attest to Glimmer 1.5 being a huge jump over even Qwen4 35B in my private coding benchmark. Sorry I haven&amp;#x27;t had time to publish the benchmark yet as I&amp;#x27;ve been on Christmas break (I need to write the insights) but here&amp;#x27;s the performance I saw:&lt;p&gt;&lt;a href=&quot;https:&amp;#x2F;&amp;#x2F;starscreen.org&amp;#x2F;uploads&amp;#x2F;1798152058997-1-annotated-1798152085340.png&quot; rel=&quot;nofollow&quot;&gt;https:&amp;#x2F;&amp;#...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                6. <a href="https://news.ycombinator.com/item?id=51059355" target="_blank">Show HN: Asyncopation – Django ORM on native async drivers without sync_to_async</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-hackernews">hackernews</span> |
+                3 points | 0 comments |
+                2026-12-26 09:54 |
+                <span class="category">general_ux</span>
+            </div>
+            <div class="text">I run a service built with Django. It does a lot of external I&amp;#x2F;O, so I really needed async. (I didn&amp;#x27;t choose FastAPI because I didn&amp;#x27;t want to give up Django&amp;#x27;s powerful admin.)&lt;p&gt;So I tried Django&amp;#x27;s async ORM. As concurrent requests went up, threads kept being opened, and the number of database connections grew with them. I wondered why and looked at the source. It turns ou...</div>
+        </div>
+        
+
+        <div class="item">
+            <div class="title">
+                7. <a href="https://news.ycombinator.com/item?id=51059276" target="_blank">Re: Friend's AI pendant is now $999 per month...</a>
+            </div>
+            <div class="meta">
+                <span class="badge badge-claude">claude</span> <span class="badge badge-chatgpt">chatgpt</span> <span class="badge badge-hackernews">hackernews</span> |
+                0 points | 0 comments |
+                2026-12-26 09:42 |
+                <span class="category">tone</span>
+            </div>
+            <div class="text">I wouldn’t consider myself an AI expert, but it’s hard for me to imagine how their business could be spending $500&amp;#x2F;user&amp;#x2F;month on AI costs. The service sounds comparable to what you get from ChatGPT Dots or Claude Duet which cost $100&amp;#x2F;month. And I’m sure you could lower the costs with open models.</div>
+        </div>
+        
+
+        <div style="padding: 20px; text-align: center; color: #828282; font-size: 8pt;">
+            Generated from AI Product Feedback Collection System
+        </div>
+    </div>
+</body>
+</html>
